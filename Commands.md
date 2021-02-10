@@ -5,7 +5,9 @@ This is a list of available commands for the bot.
 * Parameters that are enclosed with `[]` are optional for the command.
 * Parameters that have an `@` symbol in the name means that a Discord mention to a user is required in that specific parameter.
 * Parameters that are separated by a pipe (`|`) denotes a logical disjunction (i.e. x OR y).
+  * If your brain is TypeScript poisoned like mine is, you might identify this as a [union type](https://www.typescriptlang.org/docs/handbook/unions-and-intersections.html#union-types)
 * Parameters that are separated by an ampersand (`&`) denotes a logical conjunction (i.e. x AND y).
+  * If Microsoft has smoothened your brain like a pebble on the beach, you might know this as an [intersection type](https://www.typescriptlang.org/docs/handbook/unions-and-intersections.html#intersection-types)
 * Search commands with parameters that have `X:` where X is the name of a flag allows you to filter results with members of that flag.
   * Additionally, parameters that have a `any of X.fields` flag or flag member where X is the name of a [model](https://github.com/steven-peralta/rosiebot/tree/master/src/db/models) means that you can filter or sort by those fields in the search results. 
 * Assume that you must put an executor character at the beginning of every command (by default, it is `!`). 
