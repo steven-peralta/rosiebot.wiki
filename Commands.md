@@ -11,7 +11,7 @@ This is a list of available commands for the bot.
 * Assume that you must put an executor character at the beginning of every command (by default, it is `!`). 
   * This is omitted because this is a configurable setting in the bot's config file.
 
-## `ssearch [studio:]<name>`
+## `ssearch [studio:<name>]`
 
 Studio/Series search. Allows you to search for waifus of a specific series, or, if the `studio:` flag is applied, allows you to search for series produced by a specific studio.
 
@@ -27,7 +27,7 @@ Claims your daily coin gift.
 
 Views the Waifu of the Day.
 
-## `wowned [@user] [sortby:[+ | -]<any of Waifu.fields>]`
+## `wowned [@user | sortby:[+ | -]<any of Waifu.fields>]`
 
 Allows you to view the waifus that you or another user owns. Supplying a `sortby:` flag with a field of the [Waifu](https://github.com/steven-peralta/rosiebot/blob/master/src/db/models/Waifu.ts) model allows you to sort by that field. By default, the field is sorted in ascending order. You can specify which order to sort in by passing a `+` or `-` before the field name to sort in ascending or descending order respectively.
 
