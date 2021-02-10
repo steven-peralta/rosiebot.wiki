@@ -39,4 +39,4 @@ Returns a random waifu from the database.
 
 Rolls a random waifu from the gacha. More about rolling [here](https://github.com/steven-peralta/rosiebot/wiki/Gacha/).
 
-## `wsearch [sortby:[+ | -]<any of Waifu.fields> | ([sortby:[+ | -]<any of Waifu.fields>] & [<any of Waifu.fields>:<search>])]`
+#### `wsearch [sortby:[+ | -]<any of Waifu.fields> | ([sortby:[+ | -]<any of Waifu.fields>] & [<any of Waifu.fields>:<search>])]`
